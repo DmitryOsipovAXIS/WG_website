@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#f8e6d4"/>
+  <polygon points="220,0 580,0 500,500 300,500" fill="#ffe08a" opacity=".45"/>
+  <rect x="70" y="78" width="16" height="150" fill="#d63b2c"/>
+  <path d="M78 78l90 18-70 130L78 228Z" fill="#ffe08a" opacity=".8"/>
+  <rect x="80" y="248" width="640" height="168" rx="28" fill="#e7b08a"/>
+  <rect x="118" y="278" width="280" height="118" rx="8" fill="#fffdf8"/>
+  <path d="M258 278v118" stroke="#f0d4c0" stroke-width="4"/>
+  <g stroke="#e7c3b0" stroke-width="3" stroke-linecap="round">
+    <path d="M142 312h90M142 334h78M142 356h96"/>
+    <path d="M286 312h86M286 334h74M286 356h80"/>
+  </g>
+  <rect x="470" y="292" width="120" height="18" rx="3" fill="#f6b73c"/>
+  <rect x="458" y="314" width="120" height="18" rx="3" fill="#ef6c28"/>
+  <rect x="482" y="336" width="120" height="18" rx="3" fill="#c8372a"/>
+  <rect x="620" y="300" width="64" height="86" rx="8" fill="#fffdf8"/>
+  <path d="M632 324h40M632 342h34M632 360h38" stroke="#f0d4c0" stroke-width="3" stroke-linecap="round"/>
+  <ellipse cx="200" cy="430" rx="36" ry="12" fill="#6e241c"/>
+  <rect x="182" y="390" width="36" height="40" rx="8" fill="#d63b2c"/>
+  <rect x="188" y="378" width="24" height="16" rx="4" fill="#fffdf8"/>
+</svg>
